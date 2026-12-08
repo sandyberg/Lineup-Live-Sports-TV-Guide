@@ -8,7 +8,7 @@ the remote.
 
 **[Try it on the web: livesportstvguide.com](https://livesportstvguide.com)**
 
-![The guide: every sport, live games first, with the services that carry each one](screenshots/guide-allsports.png)
+![Lineup on a TV: every sport, live games first, with the services that carry each one](screenshots/hero.png)
 
 > This repo is a showcase. The source code is private; I'm happy to walk through it or share access on request.
 
@@ -34,11 +34,7 @@ the remote.
   to watch on [service]" hints.
 - **No account.** Preferences stay on the device; times show in your own time zone. Lineup collects no personal data.
 
-| Pick your services | One sport, live first |
-|---|---|
-| ![Onboarding: pick your streaming services](screenshots/services.png) | ![NBA view: Live Now, Starting Soon](screenshots/nba-live.png) |
-
-![First launch](screenshots/onboarding.png)
+![First launch, pick your services, watch](screenshots/how-it-works.png)
 
 ## How it's built
 
