@@ -6,7 +6,7 @@ Lineup is a TV-first app that shows live and upcoming games across the streaming
 your services once, and Lineup shows what's on, with live scores, and opens the right streaming app with one press of
 the remote.
 
-**[Try it on the web: livesportstvguide.com](https://livesportstvguide.com)**
+**Live now:** [App Store](https://apps.apple.com/us/app/lineup-live-sports-tv-guide/id6762933531) · [Google Play](https://play.google.com/store/apps/details?id=com.sandyberg.lineup) · [Web: livesportstvguide.com](https://livesportstvguide.com)
 
 ![Lineup on a TV: every sport, live games first, with the services that carry each one](screenshots/hero.png)
 
@@ -20,7 +20,7 @@ the remote.
 | Apple TV (tvOS) | React Native (Expo) | Built |
 | Roku | BrightScript / SceneGraph | Store-ready |
 | Web | React Native Web (Expo) | Live |
-| iOS / Android phones | Same React Native codebase | Bonus |
+| iPhone / iPad, Android | Same React Native codebase | Live on the App Store and Google Play |
 
 ## What it does
 
