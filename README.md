@@ -6,21 +6,19 @@ Lineup is a TV-first app that shows live and upcoming games across the streaming
 your services once, and Lineup shows what's on, with live scores, and opens the right streaming app with one press of
 the remote.
 
-**Live now:** [App Store](https://apps.apple.com/us/app/lineup-live-sports-tv-guide/id6762933531) · [Google Play](https://play.google.com/store/apps/details?id=com.sandyberg.lineup) · [Web: livesportstvguide.com](https://livesportstvguide.com)
+**Get it on the [App Store](https://apps.apple.com/us/app/lineup-live-sports-tv-guide/id6762933531) (iPhone, iPad and Apple TV), [Google Play](https://play.google.com/store/apps/details?id=com.sandyberg.lineup) (Android phones and TVs) and Roku.**
 
 ![Lineup on a TV: every sport, live games first, with the services that carry each one](screenshots/hero.png)
 
 > This repo is a showcase. The source code is private; I'm happy to walk through it or share access on request.
 
-## Platforms
+## Where it runs
 
-| Platform | Built with | Status |
+| Store | Devices | Built with |
 |---|---|---|
-| Android TV / Fire TV | React Native (Expo) | Built |
-| Apple TV (tvOS) | React Native (Expo) | Built |
-| Roku | BrightScript / SceneGraph | Store-ready |
-| Web | React Native Web (Expo) | Live |
-| iPhone / iPad, Android | Same React Native codebase | Live on the App Store and Google Play |
+| [App Store](https://apps.apple.com/us/app/lineup-live-sports-tv-guide/id6762933531) | iPhone, iPad, Apple TV | React Native (Expo) |
+| [Google Play](https://play.google.com/store/apps/details?id=com.sandyberg.lineup) | Android phones and tablets, Android TV | React Native (Expo) |
+| Roku | Roku TVs and streaming players | BrightScript / SceneGraph |
 
 ## What it does
 
@@ -39,23 +37,22 @@ the remote.
 ## How it's built
 
 ```
-[Sports data sources] ──→ [Lineup API] ──→ /api/events ──┬── Apple TV
-                            │                            ├── Android TV / Fire TV
-            normalize, dedupe, map broadcast              ├── Roku
-            channels to streaming services,               └── Web
+[Sports data sources] ──→ [Lineup API] ──→ /api/events ──┬── iPhone, iPad, Apple TV
+                            │                            ├── Android phones, Android TV
+            normalize, dedupe, map broadcast              └── Roku
+            channels to streaming services,
             add league packages (MLB.TV, League Pass…)
 ```
 
 - **One API for every screen.** A TypeScript / Express service pulls schedules and TV listings from several sports data
   sources, merges and de-duplicates events, maps each broadcast channel to the streaming services that carry it, and
   adds league packages. Every app reads the same endpoint, with caching and rate limiting in front.
-- **One codebase for three TV platforms and the web**, with React Native and Expo; Roku is a native BrightScript /
-  SceneGraph channel.
+- **One React Native (Expo) codebase** for iPhone, iPad, Apple TV, Android phones and Android TV; Roku is a native
+  BrightScript / SceneGraph channel.
 - **Tested before it ships.** 400+ automated tests: app unit tests, server unit and integration tests (rate limiting,
   auth, cache, error handling) and Playwright end-to-end tests of onboarding, the guide and settings. Coverage thresholds
   are enforced (99%+ of app lines).
-- **Deployed by CI.** Every push to `main` runs the whole suite in GitHub Actions; only a green run deploys the API
-  (Render) and the web app (Cloudflare Pages).
+- **Deployed by CI.** Every push to `main` runs the whole suite in GitHub Actions; only a green run deploys the API.
 
 ## Contact
 
@@ -64,4 +61,4 @@ Questions, or want a walkthrough of the code? Open an issue here, or see the
 
 ---
 
-© 2026 Mitch Sandberg. All rights reserved. Screenshots show the Fire TV build.
+© 2026 Mitch Sandberg. All rights reserved. Screenshots show the TV app.
